@@ -1,0 +1,33 @@
+# StepHatch v1.7 — paquete de prueba
+
+## Contenido
+- `index.html`: aplicación web.
+- `manifest.webmanifest` e `icon.svg`: metadatos e icono instalable.
+- `sw.js`: caché básica de archivos del mismo origen.
+
+## Acceso de demostración
+- Estudiante: `alumno@stephatch.test` / `Alumno2026!`
+- Administrador: `admin@stephatch.test` / `Admin2026!`
+
+Estas credenciales son públicas y están embebidas en el frontend: **no son autenticación segura**. No usar datos personales ni publicar como plataforma multiusuario.
+
+## Cómo probar
+Abrí `index.html` en un navegador moderno. Para probar instalación PWA y service worker, publicá la carpeta completa en un hosting HTTPS (por ejemplo, Netlify o GitHub Pages). La primera carga requiere internet porque Tailwind, fuentes e iconos se obtienen de CDNs externos. El service worker solo guarda el shell local; no se garantiza funcionamiento totalmente offline.
+
+## Cambios v1.7
+1. Respaldo JSON de progreso, evaluaciones, foro, prácticas y portfolio.
+2. Restauración validada con confirmación previa.
+3. Metadatos PWA, icono y caché básica del shell.
+4. Corrección didáctica: una corriente calculada inferior a In no demuestra por sí sola que una protección sea adecuada. Se indica verificar conductor, método de instalación, temperatura, agrupamiento, caída y coordinación.
+
+## Limitaciones conocidas
+- Sin backend ni base de datos central.
+- Sin registro/autenticación real, roles seguros ni sincronización entre dispositivos.
+- Foro y portfolio son locales al navegador.
+- No hay vacantes verificadas cargadas.
+- Asistente sin conexión a IA.
+- Constancias locales sin verificación pública.
+- La caché PWA no hace offline a los recursos externos ni convierte los datos en nube.
+
+## Publicación
+Subí **todos los archivos de esta carpeta** a un hosting estático HTTPS, manteniendo la estructura. El enlace público lo entrega el hosting después de publicar; este paquete no crea por sí solo una URL pública.
